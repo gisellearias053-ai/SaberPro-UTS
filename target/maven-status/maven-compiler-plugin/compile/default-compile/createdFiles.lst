@@ -1,0 +1,10 @@
+com\uts\saberprouts\SaberProUtsApplication.class
+com\uts\saberprouts\model\Estudiante.class
+com\uts\saberprouts\repository\EstudianteRepository.class
+com\uts\saberprouts\controller\ConsultaEstudianteController.class
+com\uts\saberprouts\model\ResultadoPrueba.class
+com\uts\saberprouts\controller\HomeController.class
+com\uts\saberprouts\controller\ResultadoPruebaController.class
+com\uts\saberprouts\controller\EstudianteController.class
+com\uts\saberprouts\repository\ResultadoPruebaRepository.class
+com\uts\saberprouts\service\IncentivoService.class
